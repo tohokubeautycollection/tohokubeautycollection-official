@@ -18,19 +18,19 @@ body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:var(--pap
 .lat{font-family:"Cormorant Garamond",serif;letter-spacing:.06em;}
 
 /* Header */
-header{position:fixed;top:0;left:0;width:100%;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:18px 46px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);box-shadow:0 1px 24px rgba(0,0,0,.06);}
+header{position:fixed;top:0;left:0;width:100%;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:16px 34px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);box-shadow:0 1px 24px rgba(0,0,0,.06);}
 .logo{display:flex;align-items:center;gap:13px;text-decoration:none;}
 .logo img{height:42px;width:auto;}
 .logo-tx{display:flex;flex-direction:column;line-height:1.1;}
 .logo .lt{font-family:"Cormorant Garamond",serif;font-size:19px;letter-spacing:.22em;font-weight:600;color:var(--red);}
 .logo .jp{font-family:"Noto Serif JP",serif;font-size:9.5px;letter-spacing:.32em;color:var(--ink-soft);margin-top:3px;}
-nav{display:flex;align-items:center;gap:26px;}
-nav a{font-family:"Cormorant Garamond",serif;font-size:14.5px;letter-spacing:.12em;text-decoration:none;color:var(--ink);font-weight:500;position:relative;}
+nav{display:flex;align-items:center;gap:20px;}
+nav a{font-family:"Cormorant Garamond",serif;font-size:13.5px;letter-spacing:.12em;text-decoration:none;color:var(--ink);font-weight:500;position:relative;}
 nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--gold);transition:.35s;}
 nav a:hover::after{width:100%;}
 nav a.current{color:var(--red);}
 nav a.current::after{width:100%;}
-.entry-btn{font-family:"Cormorant Garamond",serif;font-size:14px;letter-spacing:.14em;font-weight:600;padding:10px 20px;border:1px solid var(--red);color:var(--red);text-decoration:none;transition:.4s;}
+.entry-btn{font-family:"Cormorant Garamond",serif;font-size:13.5px;letter-spacing:.14em;font-weight:600;padding:10px 20px;border:1px solid var(--red);color:var(--red);text-decoration:none;transition:.4s;}
 .entry-btn:hover{background:var(--red);color:#fff;}
 .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;z-index:101;}
 .burger span{width:26px;height:2px;background:var(--ink);transition:.3s;}
@@ -138,11 +138,12 @@ footer .copy{text-align:center;margin-top:28px;font-family:"Cormorant Garamond",
   <nav id="nav">
     <a href="index.html#concept">CONCEPT</a>
     <a href="index.html#cats">ENTRY</a>
-    <a href="index.html#camp">BEAUTY CAMP</a>
+    <a href="index.html#camp" style="white-space:nowrap;">BEAUTY CAMP</a>
     <a href="instructors.html">INSTRUCTORS</a>
     <a href="committee.html" class="current">COMMITTEE</a>
+    <a href="lumiere.html">LUMIÈRE</a>
     <a href="gallery.html">GALLERY</a>
-    <a href="https://tohokubeautycollection-entry.netlify.app/" target="_blank" rel="noopener" class="entry-btn">早期エントリー</a>
+    <a href="https://tohokubeautycollection-entry.netlify.app/" target="_blank" rel="noopener" class="entry-btn">ENTRY</a>
   </nav>
   <div class="burger" id="burger"><span></span><span></span><span></span></div>
 </header>
